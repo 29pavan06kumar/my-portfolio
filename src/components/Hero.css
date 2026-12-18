@@ -1,0 +1,164 @@
+
+.hero {
+  width: 100%;
+  min-height: calc(100vh - 80px);
+  min-height: calc(100svh - 80px);
+  padding: 90px 12%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background: white;
+}
+
+.hero-content {
+  width: 100%;
+  max-width: 900px;
+  text-align: left;
+}
+
+.availability {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #766B82;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 35px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #8054D9;
+}
+
+.hero-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 6.2vw, 82px);
+  font-weight: 700;
+  line-height: 1.13;
+  letter-spacing: -3px;
+  color: #29183B;
+}
+
+.hero-content h1 span {
+  color: #8054D9;
+}
+.hero-description {
+  max-width: 620px;
+  margin-top: 30px;
+  color: #766B82;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 18px;
+  margin-top: 38px;
+}
+
+.hero-primary,
+.hero-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 28px;
+  border-radius: 40px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.hero-primary {
+  background: #29183B;
+  color: white;
+}
+
+.hero-primary:hover {
+  background: #8054D9;
+  transform: translateY(-2px);
+}
+
+.hero-secondary {
+  border-color: #D8C9E8;
+  color: #29183B;
+}
+
+.hero-secondary:hover {
+  border-color: #8054D9;
+  color: #8054D9;
+}
+
+.hero-note {
+  margin-top: 45px;
+  color: #888;
+  font-size: 12px;
+  line-height: 1.7;
+  letter-spacing: 0.3px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .hero {
+    padding: 85px 8%;
+    min-height: calc(85vh - 75px);
+  }
+
+  .hero-content h1 {
+    font-size: clamp(48px, 7vw, 68px);
+    letter-spacing: -2px;
+  }
+
+  .hero-description {
+    max-width: 570px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .hero {
+    min-height: auto;
+    padding: 85px 6% 75px;
+  }
+
+  .availability {
+    font-size: 10px;
+    margin-bottom: 28px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(40px, 10.5vw, 55px);
+    letter-spacing: -1.8px;
+    line-height: 1.16;
+  }
+
+  .hero-description {
+    margin-top: 24px;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .hero-buttons {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 30px;
+  }
+
+  .hero-primary,
+  .hero-secondary {
+    width: 100%;
+    padding: 15px 22px;
+  }
+
+  .hero-note {
+    margin-top: 32px;
+    font-size: 11px;
+  }
+}
